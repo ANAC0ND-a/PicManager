@@ -1,0 +1,97 @@
+﻿// C#側の変数名に合わせて定義
+uniform float iTime;
+uniform float2 isRotation; // 実体は画面サイズ(Resolution)
+
+// smoothstep関数が使えない場合の自作実装
+// (エルミート補間という計算を行っています)
+float make_smooth(float edge0, float edge1, float x) {
+    float t = clamp((x - edge0) / (edge1 - edge0), 0.0, 1.0);
+    return t * t * (3.0 - 2.0 * t);
+}
+
+// 複素数の乗算: (a+bi)*(c+di) = (ac-bd) + (ad+bc)i
+vec2 complexMul(vec2 a, vec2 b) {
+    return vec2(a.x * b.x - a.y * b.y, a.x * b.y + a.y * b.x);
+}
+
+// 複素数の絶対値の二乗: |a+bi|^2 = a^2 + b^2
+float complexMagSq(vec2 z) {
+    return z.x * z.x + z.y * z.y;
+}
+
+// HSVからRGBへの変換関数 (虹色を作るのに便利)
+vec3 hsv2rgb(vec3 c) {
+    vec4 K = vec4(1.0, 2.0 / 3.0, 1.0 / 3.0, 3.0);
+    vec3 p = abs(fract(c.xxx + K.xyz) * 6.0 - K.www);
+    return c.z * mix(K.xxx, clamp(p - K.xxx, 0.0, 1.0), c.y);
+}
+
+vec4 main(vec2 fragCoord) {
+    // 1. 座標の正規化と複素平面へのマッピング
+    // 画面中心を(0,0)とし、Y軸の範囲を -1.5 ～ 1.5 程度に設定
+    vec2 uv = (fragCoord * 2.0 - isRotation.xy) / isRotation.y;
+    vec2 z = uv * 1.5; // 拡大縮小はここを調整
+
+    // Julia集合の形状を決める定数 c
+    // この値を少し変えるだけで形が劇的に変わります
+    // 例1: vec2 c = vec2(-0.8, 0.156);
+    // 例2: 時間で少し動かすと面白い
+    vec2 c = vec2(-0.7, 0.27015) + vec2(sin(iTime * 0.5) * 0.02, cos(iTime * 0.6) * 0.02);
+
+    float iter = 0.0;
+    const float max_iter = 128.0; // 最大反復回数 (増やすと詳細になるが重くなる)
+    const float escape_radius_sq = 4.0; // 発散閾値 (通常は4.0)
+
+    // 2. 反復計算ループ
+    for (float i = 0.0; i < max_iter; i++) {
+        // z = z^2 + c
+        z = complexMul(z, z) + c;
+        
+        // 発散判定
+        if (complexMagSq(z) > escape_radius_sq) {
+            // 発散した場合、現在の反復回数を記録して抜ける
+            iter = i;
+            break;
+        }
+        iter = max_iter; // 最後まで発散しなかった場合
+    }
+
+    vec3 color = vec3(0.0);
+
+    // 3. 着色処理
+    if (iter < max_iter) {
+        // 発散した領域（外側）
+
+        // 滑らかな着色のための補間計算 (スムージング)
+        // これがないと色の縞模様が目立ってしまいます
+        float log_zn = log(complexMagSq(z)) / 2.0;
+        float nu = log(log_zn / log(2.0)) / log(2.0);
+        float smooth_iter = iter + 1.0 - nu;
+
+        // 色相(Hue)を計算: 反復回数と時間で虹色を回転させる
+        float hue = smooth_iter / 64.0 + iTime * 0.2;
+        
+        // 彩度(Saturation): 常に鮮やか
+        float saturation = 0.8;
+        
+        // 明度(Value): 境界付近(反復回数が多い)ほど明るく発光させる
+        // smooth_iterが大きいほど明るくなるように調整
+        float value = make_smooth(0.0, 1.0, smooth_iter / 30.0);
+        // さらに発光感を強調
+        value = pow(value, 0.7) * 1.2;
+
+        // HSVからRGBへ変換
+        color = hsv2rgb(vec3(hue, saturation, value));
+        
+    } else {
+        // Julia集合の内部（発散しなかった領域）
+        // ここを完全に黒くするとネオン感が強まります
+        color = vec3(0.0, 0.0, 0.05); 
+    }
+    
+    // 全体に少し青白い光彩（ブルーム効果風）を加える
+    color += vec3(0.1, 0.2, 0.4) * (1.0 / (length(uv) + 1.0)) * 0.3;
+
+    // 透明度は1.0 (不透明) で返す
+    return vec4(color, 1.0);
+}

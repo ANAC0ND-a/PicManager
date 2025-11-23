@@ -1,0 +1,52 @@
+﻿uniform float iTime;
+uniform float2 isRotation; // C#から渡される画面サイズ
+
+// 乱数生成
+float hash(vec2 p) {
+    return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
+}
+
+// smoothstep関数が使えない場合の自作実装
+// (エルミート補間という計算を行っています)
+float make_smooth(float edge0, float edge1, float x) {
+    float t = clamp((x - edge0) / (edge1 - edge0), 0.0, 1.0);
+    return t * t * (3.0 - 2.0 * t);
+}
+
+half4 main(vec2 fragCoord) {
+    // アスペクト比補正
+    vec2 uv = fragCoord / isRotation.y;
+    
+    vec3 col = vec3(1.0, 1.0, 1.0);
+    float totalSnow = 0.0;
+    
+    for (float i = 1.0; i <= 3.0; i++) {
+        float speed = i * 0.2;
+        float scale = i * 5.0;
+        
+        vec2 st = uv * scale;
+        st.y += iTime * speed;
+        
+        vec2 id = floor(st);
+        vec2 gv = fract(st) - 0.5;
+        
+        float n = hash(id);
+        vec2 offset = vec2(n - 0.5, fract(n * 34.0) - 0.5);
+        
+        float d = length(gv - offset * 0.8);
+        float radius = 0.05 / i;
+        
+        // 【修正箇所】smoothstep の代わりに自作関数 make_smooth を使用
+        float snow = make_smooth(radius, radius - 0.01, d);
+        
+        snow *= 0.5 + 0.5 * sin(iTime + n * 10.0);
+        
+        totalSnow += snow;
+    }
+    
+    // クランプ
+    totalSnow = clamp(totalSnow, 0.0, 1.0);
+
+    // Premultiplied Alpha 出力
+    return half4(col * totalSnow, totalSnow);
+}

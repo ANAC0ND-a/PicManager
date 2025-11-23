@@ -1,0 +1,11 @@
+﻿// test.sksl
+uniform float iTime;
+uniform float2 isRotation;
+
+vec4 main(vec2 fragCoord) {
+    // 色を時間(iTime)と座標(fragCoord)で変化させる
+    float r = 0.5 + 0.5 * cos(iTime + fragCoord.x / 100.0);
+    float g = 0.5 + 0.5 * cos(iTime + fragCoord.y / 100.0 + 2.0);
+    float b = 0.5 + 0.5 * cos(iTime + 4.0);
+    return vec4(r, g, b, 0.3);
+}

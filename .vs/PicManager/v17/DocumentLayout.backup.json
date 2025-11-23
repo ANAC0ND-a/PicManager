@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\views\\pictureshow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:views\\pictureshow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\views\\pictureshow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:views\\pictureshow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\models\\shaderhostcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:models\\shaderhostcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\assets\\neonjulia.sksl||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:assets\\neonjulia.sksl||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\assets\\snow.sksl||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:assets\\snow.sksl||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\assets\\test.sksl||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:assets\\test.sksl||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|c:\\users\\shota\\desktop\\hobbys\\c#_programs\\picmanager\\picmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{60B3150B-C842-7EBC-49D1-04F82E956B37}|PicManager.csproj|solutionrelative:picmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NeonJulia.sksl",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Assets\\NeonJulia.sksl",
+              "RelativeDocumentMoniker": "Assets\\NeonJulia.sksl",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Assets\\NeonJulia.sksl",
+              "RelativeToolTip": "Assets\\NeonJulia.sksl",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-23T02:05:52.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Snow.sksl",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Assets\\Snow.sksl",
+              "RelativeDocumentMoniker": "Assets\\Snow.sksl",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Assets\\Snow.sksl",
+              "RelativeToolTip": "Assets\\Snow.sksl",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-23T01:57:00.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PicManager.csproj",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\PicManager.csproj",
+              "RelativeDocumentMoniker": "PicManager.csproj",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\PicManager.csproj",
+              "RelativeToolTip": "PicManager.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-15T13:22:21.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "test.sksl",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Assets\\test.sksl",
+              "RelativeDocumentMoniker": "Assets\\test.sksl",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Assets\\test.sksl",
+              "RelativeToolTip": "Assets\\test.sksl",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-21T14:03:56.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PictureShow.axaml",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Views\\PictureShow.axaml",
+              "RelativeDocumentMoniker": "Views\\PictureShow.axaml",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Views\\PictureShow.axaml",
+              "RelativeToolTip": "Views\\PictureShow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T12:10:28.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PictureShow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Views\\PictureShow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\PictureShow.axaml.cs",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Views\\PictureShow.axaml.cs",
+              "RelativeToolTip": "Views\\PictureShow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:10:28.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\App.axaml.cs",
+              "RelativeDocumentMoniker": "App.axaml.cs",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\App.axaml.cs",
+              "RelativeToolTip": "App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:32:11.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShaderHostControl.cs",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Models\\ShaderHostControl.cs",
+              "RelativeDocumentMoniker": "Models\\ShaderHostControl.cs",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\Models\\ShaderHostControl.cs",
+              "RelativeToolTip": "Models\\ShaderHostControl.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAgwP0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:21:52.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\App.axaml",
+              "RelativeDocumentMoniker": "App.axaml",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\App.axaml",
+              "RelativeToolTip": "App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T09:40:57.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:40:12.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "C:\\Users\\shota\\Desktop\\Hobbys\\C#_Programs\\PicManager\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T09:40:12.212Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
